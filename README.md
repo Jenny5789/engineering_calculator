@@ -2,7 +2,7 @@
 
 # 공학용 계산기
 
-CASIO 공학용 계산기 UI를 참고해 만든 **Python 데스크톱 계산기**
+Python 기본기(자료구조·예외처리·정규식)를 활용한 **GUI 계산기 구현**
 
 `Python` · `Flet`
 
@@ -28,13 +28,9 @@ CASIO 공학용 계산기 UI를 참고해 만든 **Python 데스크톱 계산기
 
 ## 2. 주요 화면
 
-| 시작 화면 | 계산 결과 |
-| --- | --- |
-| <img src="images/screenshot.png" width="100%" alt="시작 화면"> | <img src="images/screenshot_result.png" width="100%" alt="계산 결과"> |
-
-| 괄호 오류 1 | 괄호 오류 2 |
-| --- | --- |
-| <img src="images/screenshot_error1.png" width="100%" alt="괄호 오류 1"> | <img src="images/screenshot_error2.png" width="100%" alt="괄호 오류 2"> |
+| 시작 화면 | 계산 결과 | 괄호 오류 1 | 괄호 오류 2 |
+| --- | --- | --- | --- |
+| <img src="images/screenshot.png" width="180" alt="시작 화면"> | <img src="images/screenshot_result.png" width="180" alt="계산 결과"> | <img src="images/screenshot_error1.png" width="180" alt="괄호 오류 1"> | <img src="images/screenshot_error2.png" width="180" alt="괄호 오류 2"> |
 
 ---
 
